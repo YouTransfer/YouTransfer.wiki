@@ -2,7 +2,7 @@ To get a good overview of the YouTransfer features, make sure to check out the d
 
 You can access the demo instance by navigating to http://demo.youtransfer.io
 
-## limitations
+## Limitations
 Due to the nature of the instance, being for demo puposes only, there are a few limits:
 
 - The maximum size of uploaded files is limited to 100Kb
