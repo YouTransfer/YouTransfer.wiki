@@ -1,11 +1,11 @@
-[Demo instance](YouTransfer Demo)
-Installation
+1. [Demo instance](YouTransfer Demo)
+2. Installation
   * [Docker](docker)
   * [NodeJS](nodejs)
   * [NPM](npm)
-Usage
+3. Usage
   * [Hosting](hosting)
   * [Uploading & Sharing files](uploading)
   * [Downloading files](downloading)
   * [Settings](settings)
-Legal stuff
+4. Legal stuff
