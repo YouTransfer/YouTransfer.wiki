@@ -4,7 +4,6 @@ Created to be installed behind the firewall on private servers, YouTransfer aims
 
 These documentation pages will address the following topics:
 
-- [Demo instance](YouTransfer Demo)
 - Installation
   * [Docker](docker)
   * [NodeJS](nodejs)
@@ -14,4 +13,5 @@ These documentation pages will address the following topics:
   * [Uploading & Sharing files](uploading)
   * [Downloading files](downloading)
   * [Settings](settings)
+- [Demo instance](YouTransfer Demo)
 - [Legal stuff](Licensing)
