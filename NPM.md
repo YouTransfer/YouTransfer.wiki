@@ -2,7 +2,7 @@ YouTransfer is also available as an NPM package. This allows you to start a new 
 
 You can install the NPM package by running `npm install youtransfer -g`
 
-## Starting a new NodeJS project
+#### Starting a new NodeJS project
 
 To start a new NodeJS project based on YouTransfer, create a new empty directory (e.g. '~/meTransfer'). Run `youtransfer init` in your project directory, which will copy all necessary files. Finalise the project setup by running `npm init` and `npm install`.
 
