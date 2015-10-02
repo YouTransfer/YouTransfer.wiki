@@ -14,4 +14,4 @@ These documentation pages will address the following topics:
   * [Uploading & Sharing files](uploading)
   * [Downloading files](downloading)
   * [Settings](settings)
-- [Legal stuff](legal)
+- [Legal stuff](Licensing)
