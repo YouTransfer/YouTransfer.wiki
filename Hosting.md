@@ -4,6 +4,12 @@ The easiest way to host YouTransfer from your local system is to use [Ngrok](htt
 
 NGrok offers custom domains and secure connections using SSL, which is highly recommended.
 
+#### Heroku, Microsoft Azure, Amazon AWS or Google Cloud
+
+If you do not feel strongly about running YouTransfer on your private servers behind the firewall with secure storage, it is also an option to use services like [Heroku](http://www.heroku.com), [Microsoft Azure](http://azure.com), [Amazon AWS](http://aws.amazon.com) or [Google Cloud](https://cloud.google.com). With the option to store your files remotely, YouTransfer can easily run on any of these platforms.
+
+Please make sure to track issues #92 and #93, which will implement an SFTP storage provider and encrypted file storage. This will enable you to run YouTransfer on any of these cloud platforms whilst still having the ability to leverage security storage.
+
 #### Reverse Proxy
 
 If you are hosting YouTransfer on your own servers, it is recommended that you add a reverse proxy in front of the application. There are several solutions available, like [HAProxy](http://www.haproxy.org), [Nginx](http://nginx.org) or [Apache Httpd](http://httpd.apache.org). 
