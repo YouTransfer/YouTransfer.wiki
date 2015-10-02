@@ -9,4 +9,4 @@
   * [Uploading & Sharing files](uploading)
   * [Downloading files](downloading)
   * [Settings](settings)
-- Legal stuff
+- [Legal stuff](Licensing)
