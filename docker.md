@@ -4,12 +4,14 @@ If you wish to install YouTransfer in your own environment without any modificat
 
 You can run the application with the following command:
 
-`docker run -d 
+````
+docker run -d 
 -v [path_to_upload_folder]:/opt/youtransfer/uploads 
 -v [path_to_config.json]:/opt/youtransfer/config.json 
 -v [path_to_settings.json]:/opt/youtransfer/settings.json 
 -p 80:5000 
-remie/youtransfer`
+remie/youtransfer
+````
 
 You can now connect to YouTransfer by browsing to http://[docker_host_ip]/
 
