@@ -1,5 +1,4 @@
 #### [YouTransfer](Home)
-- [Demo instance](YouTransfer Demo)
 - Installation
   * [Docker](docker)
   * [NodeJS](nodejs)
@@ -9,4 +8,5 @@
   * [Uploading & Sharing files](uploading)
   * [Downloading files](downloading)
   * [Settings](settings)
+- [Demo instance](YouTransfer Demo)
 - [Legal stuff](Licensing)
