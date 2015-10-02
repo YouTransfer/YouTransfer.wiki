@@ -8,5 +8,5 @@
   * [Uploading & Sharing files](uploading)
   * [Downloading files](downloading)
   * [Settings](settings)
-- [Demo instance](YouTransfer Demo)
+- [Demo instance](Demo)
 - [Legal stuff](Licensing)
