@@ -1,3 +1,10 @@
+You can run YouTransfer stand-alone by simply downloading the [latest release](https://github.com/remie/YouTransfer/releases).  
+Unpack the file and run it using `PORT=80 npm start`.
+
+This requires NodeJS to be installed and you might need root/administrator privileges on your system.
+
+The YouTransfer application does not implement any access control, not does it support SSL. For security reasons, it is therefor recommended to use any of the suggestions listed below.
+
 #### Ngrok
 
 The easiest way to host YouTransfer from your local system is to use [Ngrok](http://ngrok.com). This will create a secure tunnel between your computer and the NGrok servers, exposing the YouTransfer application to the outside world. 
