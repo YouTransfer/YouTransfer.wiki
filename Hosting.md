@@ -1,7 +1,7 @@
 You can run YouTransfer stand-alone by simply downloading the [latest release](https://github.com/remie/YouTransfer/releases).  
 Unpack the file and run it using `PORT=80 npm start`.
 
-This requires NodeJS to be installed and you might need root/administrator privileges on your system.
+This requires [NodeJS](http://nodejs.org) to be installed and you might need root/administrator privileges on your system.
 
 The YouTransfer application does not implement any access control, not does it support SSL. For security reasons, it is therefor recommended to use any of the suggestions listed below.
 
