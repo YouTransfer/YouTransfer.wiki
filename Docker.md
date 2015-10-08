@@ -9,7 +9,7 @@ docker run -d
 -v [path_to_upload_folder]:/opt/youtransfer/uploads 
 -v [path_to_config_folder]:/opt/youtransfer/config 
 -p 80:5000 
-remie/youtransfer
+remie/youtransfer:stable
 ````
 
 You can now connect to YouTransfer by browsing to http://[docker_host_ip]/
