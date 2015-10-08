@@ -14,7 +14,8 @@ remie/youtransfer
 
 You can now connect to YouTransfer by browsing to http://[docker_host_ip]/
 
-N.B. the config folder contains two files: the `config.json`, which is the application configuration, and the `settings.json` file. 
+### YouTransfer configuration
+The config folder contains two files: the `config.json`, which is the application configuration, and the `settings.json` file. 
 
 The `config.json` file contains static information: it cannot be modified on runtime. In addition, it is a placeholder for default values of user settings. The `settings.json` file contains all settings that can be adjusted through the web interface. It is recommended to store the config folder outside the Docker container for persistance.
 
