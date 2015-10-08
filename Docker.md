@@ -1,6 +1,6 @@
 If you wish to install YouTransfer in your own environment without any modifications, the [Docker image](http://hub.docker.com/r/remie/youtransfer/) is the most quick and easy approach. Simply [install docker](https://docs.docker.com/installation/) and run:
 
-`docker pull remie/youtransfer`
+`docker pull remie/youtransfer:stable`
 
 You can run the application with the following command:
 
