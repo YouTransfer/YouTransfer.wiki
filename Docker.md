@@ -7,15 +7,18 @@ You can run the application with the following command:
 ````
 docker run -d 
 -v [path_to_upload_folder]:/opt/youtransfer/uploads 
--v [path_to_config.json]:/opt/youtransfer/config.json 
--v [path_to_settings.json]:/opt/youtransfer/settings.json 
+-v [path_to_config_folder]:/opt/youtransfer/config 
 -p 80:5000 
 remie/youtransfer
 ````
 
 You can now connect to YouTransfer by browsing to http://[docker_host_ip]/
 
-N.B. the `config.json` file is the application configuration. This is static information: it cannot be modified on runtime. In addition, it is a placeholder for default values of user settings. The `settings.json` file contains all settings that can be adjusted through the web interface. It is recommended to store this outside the Docker container for persistance.
+N.B. the config folder contains two files: the `config.json`, which is the application configuration, and the `settings.json` file. 
+
+The `config.json` file contains static information: it cannot be modified on runtime. In addition, it is a placeholder for default values of user settings. The `settings.json` file contains all settings that can be adjusted through the web interface. It is recommended to store the config folder outside the Docker container for persistance.
+
+You can also use a data container to persist the configuration. Please refer to the [Docker documentation](https://docs.docker.com/userguide/dockervolumes/) and [this excellent tutorial](https://medium.com/@ramangupta/why-docker-data-containers-are-good-589b3c6c749e) for more information on data containers.
 
 #### Security warning
 
